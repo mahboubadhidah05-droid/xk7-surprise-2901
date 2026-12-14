@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Happy 01/01</title>
+<meta name="claude:search" content="A romantic birthday card as a web page: a burgundy envelope with a gold wax seal opens onto a torn-paper love letter, a film strip of photos, a song player card and a winding road with a sweet line. Like a digital birthday love letter or gift page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Italiana&family=Homemade+Apple&family=Caveat:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--wine:#4a0a14;--deep:#2a050b;--red:#8e1226;--paper:#f1ece1;--ink:#2b1a1a;--gold:#c9a25a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}body{margin:0;background:var(--deep);color:var(--ink);font:17px/1.55 "Cormorant Garamond",Georgia,serif;overflow-x:clip}
+main{max-width:480px;margin:0 auto;background:var(--wine)}
+section{position:relative;min-height:100svh;display:flex;align-items:center;justify-content:center;padding:40px 20px;overflow:hidden}
+.ph{background:linear-gradient(135deg,#3b2a2a,#7a5a52);display:flex;align-items:center;justify-content:center;color:#f1ece1aa;font:14px "Caveat",cursive;background-size:cover;background-position:center}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+
+<style>
+#cover{flex-direction:column;gap:34px;background:radial-gradient(circle at 50% 40%,#5c0f1c,var(--wine) 70%)}
+#cover h1{font:400 46px/1 "Italiana",serif;color:var(--gold);margin:0;letter-spacing:.02em}
+.env{position:relative;width:min(78vw,300px);aspect-ratio:3/2;background:#7d1424;border-radius:4px;box-shadow:0 18px 40px #0008;cursor:pointer;border:0;padding:0;perspective:800px;display:block;-webkit-tap-highlight-color:transparent}
+.env::before{content:"";position:absolute;inset:0;background:linear-gradient(to top right,transparent 49.5%,#6a0f1e 50%) left/50% 100% no-repeat,linear-gradient(to top left,transparent 49.5%,#6a0f1e 50%) right/50% 100% no-repeat}
+.flap{position:absolute;inset:0 0 auto;height:62%;background:#8a1628;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .8s ease;filter:drop-shadow(0 3px 3px #0006)}
+.seal{position:absolute;left:50%;top:62%;width:58px;height:58px;translate:-50% -50%;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f4dc9a,#c9a25a 45%,#8d6a2c);box-shadow:0 3px 8px #0007,inset 0 0 0 5px #b88f45;display:grid;place-items:center;transition:opacity .4s}
+.env.open .flap{transform:rotateX(180deg)}
+.env.open .seal{opacity:0}
+.hint{font:italic 16px "Cormorant Garamond",serif;color:#e9cfa0b0}
+</style>
+<section id="cover">
+  <h1>Open it</h1>
+  <a class="env" id="env" href="#letter" aria-label="Open the envelope">
+    <div class="flap"></div>
+    <div class="seal"><svg width="30" height="30" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z" fill="none" stroke="#7a5520" stroke-width="1.8"/></svg></div>
+  </a>
+  <div class="hint">tap the envelope &darr;</div>
+</section>
+
+<div id="rest">
+
+<style>
+#letter{background:var(--wine)}
+.torn{position:relative;width:100%;max-width:400px;background:var(--paper);padding:70px 30px 46px;text-align:center;box-shadow:0 14px 30px #0007;
+clip-path:polygon(2% 3%,9% 1%,17% 3%,26% 0,35% 2%,44% 1%,53% 3%,62% 0,71% 2%,80% 1%,89% 3%,97% 1%,99% 9%,98% 20%,100% 31%,98% 43%,100% 55%,98% 67%,100% 79%,98% 90%,99% 97%,90% 99%,81% 97%,72% 100%,62% 98%,52% 100%,42% 98%,32% 100%,22% 98%,12% 100%,3% 98%,1% 89%,2% 77%,0 65%,2% 53%,0 41%,2% 29%,0 17%)}
+.wax{position:absolute;left:50%;top:-6px;translate:-50% -50%;width:104px;filter:drop-shadow(0 6px 6px #0006);z-index:2}
+.letterwrap{position:relative;width:100%;max-width:400px;margin-top:50px}
+.torn h2{font:500 30px/1.1 "Cormorant Garamond",serif;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px;letter-spacing:.06em;margin:0 0 16px}
+.torn p{margin:0;font-size:17px;line-height:1.45}
+</style>
+<section id="letter">
+  <div class="letterwrap">
+    <svg class="wax" viewBox="0 0 120 110"><defs><radialGradient id="w" cx="40%" cy="35%"><stop offset="0" stop-color="#c2384c"/><stop offset=".6" stop-color="#8a1426"/><stop offset="1" stop-color="#55070f"/></radialGradient></defs><path d="M60 104C30 86 6 64 8 38 10 16 32 4 50 14c4 2 7 6 10 10 3-4 6-8 10-10 18-10 40 2 42 24 2 26-22 48-52 66z" fill="url(#w)"/><path d="M60 84C40 72 26 58 27 42c1-12 13-18 23-12 4 2 7 6 10 10 3-4 6-8 10-10 10-6 22 0 23 12 1 16-13 30-33 42z" fill="none" stroke="#5a0a14" stroke-width="4" opacity=".7"/></svg>
+    <div class="torn">
+      <h2>HAPPY 01/01</h2>
+      <p>Happy birthday, my love! Today is all about you, the person who makes my world softer and brighter just by being in it. I'm so grateful you were born, and even more grateful that life brought you to me. I hope this new year of your life is full of laughter, big dreams coming true and all the happiness you truly deserve. Thank you for every moment, every smile and every memory we've made together. I can't wait to celebrate many, many more birthdays by your side. I love you, always.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+#film{background:var(--wine);padding:30px 0}
+.collage{position:relative;width:100%;max-width:440px;height:min(170vw,760px)}
+.note{position:absolute;right:0;top:4%;width:52%;height:92%;background:repeating-linear-gradient(#f4f0ea 0 25px,#c9c3bd 25px 26px);border-left:2px solid #d9a3a3;padding:30px 8px 0 34px;font:14px/26px "Homemade Apple",cursive;color:#6b1020;box-shadow:0 8px 20px #0006;transform:rotate(1.5deg);overflow:hidden}
+.note b{color:var(--red);font-weight:400}
+.strip{position:absolute;left:4%;top:10%;width:52%;height:84%;background:#111;padding:0 22px;transform:rotate(-5deg);display:flex;flex-direction:column;gap:10px;justify-content:center;box-shadow:0 10px 24px #000a;
+background-image:linear-gradient(#111,#111),repeating-linear-gradient(#111 0 8px,#eee 8px 18px,#111 18px 26px);background-size:100% 100%,0 0}
+.strip::before,.strip::after{content:"";position:absolute;top:0;bottom:0;width:12px;background:repeating-linear-gradient(transparent 0 7px,#f2f2f2 7px 17px,transparent 17px 24px)}
+.strip::before{left:5px}.strip::after{right:5px}
+.strip .ph{flex:1;border-radius:2px;filter:grayscale(1) contrast(1.05)}
+.fav{position:absolute;left:6%;top:1%;font:500 34px/.9 "Caveat",cursive;color:#f0d9c4;text-shadow:2px 2px 0 #8e1226,3px 3px 0 #2a050b;transform:rotate(-8deg);z-index:3}
+.bow{position:absolute;right:4%;top:2%;width:92px;z-index:3;transform:rotate(14deg)}
+.cherry{position:absolute;right:6%;bottom:4%;width:70px;z-index:3}
+.love{position:absolute;left:8%;bottom:1%;background:#f4f0ea;font:22px "Homemade Apple",cursive;color:#2b1a1a;padding:2px 14px;transform:rotate(-4deg);z-index:3;box-shadow:0 4px 10px #0005}
+</style>
+<section id="film">
+  <div class="collage">
+    <div class="note">you are the one<br>I want with me<br>on every road <b>♥</b><br>you make me<br>laugh, you make<br>me feel safe,<br>you make home<br>feel like a person<br><b>♥</b> thank you<br>for choosing me<br>every single day<br>my heart is all<br>yours <b>♥</b></div>
+    <div class="strip">
+      <div class="ph" data-p="0" style="background-image:url('p1.jpg')"></div>
+      <div class="ph" data-p="1" style="background-image:url('p2.jpg')"></div>
+      <div class="ph" data-p="2" style="background-image:url('p3.jpg')"></div>
+    </div>
+    <div class="fav">Favorite<br>&nbsp;&nbsp;person</div>
+    <svg class="bow" viewBox="0 0 100 80"><g fill="#a3112a" stroke="#6b0715" stroke-width="2"><path d="M50 30C30 5 5 10 8 30s30 10 42 0z"/><path d="M50 30C70 5 95 10 92 30s-30 10-42 0z"/><path d="M48 34 30 76l10-4 6 8 6-44z"/><path d="M52 34l18 42-10-4-6 8-6-44z"/><circle cx="50" cy="31" r="7"/></g></svg>
+    <svg class="cherry" viewBox="0 0 80 90"><path d="M44 6C40 30 26 44 22 58M44 6c4 24 14 34 20 48" stroke="#3b4a1c" stroke-width="3" fill="none"/><path d="M44 6c10-6 22-2 26 6-10 4-20 2-26-6z" fill="#4d6b24"/><circle cx="22" cy="68" r="17" fill="#b0102a"/><circle cx="60" cy="64" r="17" fill="#990c22"/><circle cx="16" cy="62" r="4" fill="#fff8"/><circle cx="54" cy="58" r="4" fill="#fff8"/></svg>
+    <div class="love">i love you</div>
+  </div>
+</section>
+
+<style>
+#song{background:radial-gradient(ellipse at 70% 30%,#f2ede4,#d9d1c4 55%,#7a1222 56%,#5c0b18);padding:40px 16px}
+#song::before{content:"";position:absolute;inset:0;background:repeating-conic-gradient(from 10deg at 60% 40%,#ffffff10 0 4deg,#0000000d 4deg 9deg);pointer-events:none}
+.player{position:relative;width:100%;max-width:340px;background:#7d1424;padding:14px 16px 18px;box-shadow:0 16px 34px #0008;text-align:center}
+.player a{display:block;color:#f3d9c0;font:500 12px/1.2 "Cormorant Garamond",serif;letter-spacing:.12em;text-decoration:underline;text-underline-offset:3px;margin-bottom:10px;padding:6px 0}
+.player .ph{aspect-ratio:1;width:100%;background-position:center 45%}
+.meta{color:#f3e4d4;margin-top:12px;font-size:18px}
+.meta small{display:block;font-size:14px;opacity:.75}
+.bar{height:3px;background:#f3d9c044;margin:10px 4px;border-radius:2px}
+.bar i{display:block;height:100%;width:38%;background:#f3d9c0;border-radius:2px}
+.ctrl{display:flex;justify-content:center;gap:26px;align-items:center}
+.ctrl a{margin:0;padding:0;text-decoration:none;display:grid;place-items:center;width:44px;height:44px}
+.tulips{position:absolute;right:-8px;bottom:-30px;width:110px;transform:rotate(-12deg)}
+</style>
+<section id="song">
+  <div class="player">
+    <a href="https://youtu.be/ONkFzWXi6so?si=01Xcxw8scIh4GrBi" target="_blank" rel="noopener">CLICK HERE TO LISTEN TO OUR SONG</a>
+    <div class="ph" data-p="3" style="background-image:url('p4.jpg')"></div>
+    <div class="meta">Lovesong<small>Adele</small></div>
+    <div class="bar"><i></i></div>
+    <div class="ctrl">
+      <a href="https://youtu.be/ONkFzWXi6so?si=01Xcxw8scIh4GrBi" target="_blank" rel="noopener" aria-label="Previous"><svg width="18" height="18" viewBox="0 0 24 24" fill="#f3d9c0"><path d="M6 5h2v14H6zM20 5v14L9 12z"/></svg></a>
+      <a href="https://youtu.be/ONkFzWXi6so?si=01Xcxw8scIh4GrBi" target="_blank" rel="noopener" aria-label="Play our song"><svg width="40" height="40" viewBox="0 0 40 40"><circle cx="20" cy="20" r="19" fill="#f3d9c0"/><path d="M16 12l12 8-12 8z" fill="#7d1424"/></svg></a>
+      <a href="https://youtu.be/ONkFzWXi6so?si=01Xcxw8scIh4GrBi" target="_blank" rel="noopener" aria-label="Next"><svg width="18" height="18" viewBox="0 0 24 24" fill="#f3d9c0"><path d="M16 5h2v14h-2zM4 5v14l11-7z"/></svg></a>
+    </div>
+    <svg class="tulips" viewBox="0 0 100 130"><path d="M50 128 40 60M50 128l12-70M50 128 26 70M50 128l26-60" stroke="#3f5a22" stroke-width="3" fill="none"/><g fill="#b3132c"><path d="M30 44c-8 0-10 16-8 26 6 4 14 4 16-2 2-10-2-24-8-24z"/><path d="M62 38c-8 0-10 16-8 26 6 4 14 4 16-2 2-10-2-24-8-24z"/><path d="M45 30c-8 0-10 16-8 26 6 4 14 4 16-2 2-10-2-24-8-24z"/><path d="M78 46c-8 0-10 16-8 26 6 4 14 4 16-2 2-10-2-24-8-24z"/></g><path d="M20 90 50 84l30 6-30 40z" fill="#f4f0ea" stroke="#cfc7bd"/></svg>
+  </div>
+</section>
+
+<style>
+#road{background:#ece7e1;padding:0}
+#road .rd{position:absolute;inset:0;width:100%;height:100%}
+.line{position:relative;z-index:1;margin:0 6% 0 48%;font:400 28px/1.15 "Cormorant Garamond",serif;color:#3a2420;text-align:center;translate:0 -8vh}
+.heart{position:absolute;left:50%;bottom:6%;translate:-50% 0;z-index:1}
+</style>
+<section id="road">
+  <svg class="rd" viewBox="0 0 300 600" preserveAspectRatio="none" aria-hidden="true">
+    <g fill="none"><path d="M310 40C200 0 30 10 34 110S105 200 95 290 15 370 40 450s240 10 230 100-160 50-280 40" stroke="#fff" stroke-width="46"/><path d="M310 40C200 0 30 10 34 110S105 200 95 290 15 370 40 450s240 10 230 100-160 50-280 40" stroke="#3a3a3a" stroke-width="38"/><path d="M310 40C200 0 30 10 34 110S105 200 95 290 15 370 40 450s240 10 230 100-160 50-280 40" stroke="#fff" stroke-width="2.5" stroke-dasharray="12 10"/></g>
+  </svg>
+  <p class="line">Do you have<br>a map?<br>Because I<br>keep getting<br>lost in your<br>eyes.</p>
+  <svg class="heart" width="44" height="40" viewBox="0 0 24 22"><path d="M12 21S1 14 1 7a5.5 5.5 0 0 1 11-1.5A5.5 5.5 0 0 1 23 7c0 7-11 14-11 14z" fill="#4a0a14"/></svg>
+</section>
+
+</div>
+</main>
+
+<script>
+{
+/* Mets tes photos ici (je les ajoute pour toi si tu me les envoies) */
+const PHOTOS = ['p1.jpg', 'p2.jpg', 'p3.jpg', 'p4.jpg'];
+document.querySelectorAll('.ph[data-p]').forEach(el => {
+  const src = PHOTOS[+el.dataset.p];
+  if (src) { el.style.backgroundImage = `url("${src}")`; el.textContent = ''; }
+});
+const env = document.getElementById('env'), rest = document.getElementById('rest');
+env.addEventListener('click', e => {
+  e.preventDefault();
+  env.classList.add('open');
+  setTimeout(() => document.getElementById('letter').scrollIntoView({behavior:'smooth'}), 700);
+});
+}
+</script>
+</body>
+</html>
